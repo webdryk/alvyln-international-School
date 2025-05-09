@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alvlyn International School - Excellence in Education</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Glide.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.core.min.css">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --secondary: #1e40af;
+            --accent: #f59e0b;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.9) 0%, rgba(30, 64, 175, 0.9) 100%);
+        }
+        .scroll-down {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-20px);}
+            60% {transform: translateY(-10px);}
+        }
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-md z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="./Screenshot From 2025-05-09 12-34-22.png" alt="Alvlyn International  Logo" class="w-10 h-10 rounded-full">
+                <span class="text-xl font-bold text-blue-600 hidden sm:block">Alvlyn International School</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-blue-600 font-medium hover:text-blue-800 transition">Home</a>
+                <a href="#about" class="text-gray-700 font-medium hover:text-blue-600 transition">About</a>
+                <a href="#academics" class="text-gray-700 font-medium hover:text-blue-600 transition">Academics</a>
+                <a href="#facilities" class="text-gray-700 font-medium hover:text-blue-600 transition">Facilities</a>
+                <a href="#events" class="text-gray-700 font-medium hover:text-blue-600 transition">Events</a>
+                <a href="#contact" class="text-gray-700 font-medium hover:text-blue-600 transition">Contact</a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <!-- <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-medium transition hidden sm:inline-block">Portal Login</a> -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600">Home</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600">About</a>
+            <a href="#academics" class="block py-2 text-gray-700 hover:text-blue-600">Academics</a>
+            <a href="#facilities" class="block py-2 text-gray-700 hover:text-blue-600">Facilities</a>
+            <a href="#events" class="block py-2 text-gray-700 hover:text-blue-600">Events</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600">Contact</a>
+            <!-- <a href="#" class="block py-2 text-blue-600 font-medium">Portal Login</a> -->
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24 relative overflow-hidden">
+        <div class="absolute inset-0 hero-gradient opacity-95"></div>
+        <!-- <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80')] bg-cover bg-center"></div> -->
+                <div class="absolute inset-0 bg-[url('https://img.freepik.com/free-photo/african-kids-having-lesson-school_23-2148892537.jpg')] bg-cover bg-center"></div>
+
+
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-2xl mx-auto text-center text-white" data-aos="fade-up">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Shaping Future Leaders</h1>
+                <p class="text-xl md:text-2xl mb-8">At Alvlyn International , we provide a nurturing environment that fosters academic excellence and personal growth.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#admissions" class="bg-white text-blue-600 hover:bg-gray-100 px-6 py-3 rounded-md font-medium transition shadow-lg">Apply Now</a>
+                    <a href="#about" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-600 px-6 py-3 rounded-md font-medium transition">Learn More</a>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#about" class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white scroll-down" data-aos="fade-up" data-aos-delay="300">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </a>
+    </section>
+    
+
+   <!-- Animated Stats Section -->
+<section class="py-12 bg-gradient-to-br from-blue-50 to-blue-100 relative overflow-hidden">
+    <!-- Animated background elements -->
+    <div class="absolute inset-0 z-0 opacity-20">
+        <div class="absolute top-10 left-1/4 w-32 h-32 bg-blue-200 rounded-full filter blur-xl animate-float-1"></div>
+        <div class="absolute bottom-20 right-1/4 w-40 h-40 bg-blue-300 rounded-full filter blur-xl animate-float-2"></div>
+    </div>
+    
+    <div class="container mx-auto px-4 relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <!-- Graduation Rate -->
+            <div class="p-6 bg-white bg-opacity-80 backdrop-blur-sm rounded-xl border border-blue-200 hover:border-blue-300 transition-all duration-300 hover:shadow-lg hover:scale-105 transform-gpu"
+                 data-aos="fade-up" data-aos-delay="100">
+                <div class="relative">
+                    <div class="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 mb-2 countup" data-target="98">0</div>
+                    <div class="absolute inset-0 bg-white bg-opacity-30 rounded-full animate-pulse-slow"></div>
+                </div>
+                <div class="text-gray-600 mt-3 font-medium">Graduation Rate</div>
+                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-purple-400 animate-expand-horizontal"></div>
+            </div>
+            
+            <!-- Student-Teacher Ratio -->
+            <div class="p-6 bg-white bg-opacity-80 backdrop-blur-sm rounded-xl border border-blue-200 hover:border-blue-300 transition-all duration-300 hover:shadow-lg hover:scale-105 transform-gpu"
+                 data-aos="fade-up" data-aos-delay="200">
+                <div class="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 mb-2">
+                    <span class="countup-ratio" data-target="24">0</span>:<span class="countup-ratio" data-target="1">0</span>
+                </div>
+                <div class="text-gray-600 mt-3 font-medium">Student-Teacher Ratio</div>
+                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-purple-400 animate-expand-horizontal delay-100"></div>
+            </div>
+            
+            <!-- Extracurricular Clubs -->
+            <div class="p-6 bg-white bg-opacity-80 backdrop-blur-sm rounded-xl border border-blue-200 hover:border-blue-300 transition-all duration-300 hover:shadow-lg hover:scale-105 transform-gpu"
+                 data-aos="fade-up" data-aos-delay="300">
+                <div class="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 mb-2">
+                    <span class="countup" data-target="15">0</span>+
+                </div>
+                <div class="text-gray-600 mt-3 font-medium">Extracurricular Clubs</div>
+                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-purple-400 animate-expand-horizontal delay-200"></div>
+            </div>
+            
+            <!-- College Acceptance -->
+            <div class="p-6 bg-white bg-opacity-80 backdrop-blur-sm rounded-xl border border-blue-200 hover:border-blue-300 transition-all duration-300 hover:shadow-lg hover:scale-105 transform-gpu"
+                 data-aos="fade-up" data-aos-delay="400">
+                <div class="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 mb-2 countup" data-target="100">0</div>
+                <div class="text-gray-600 mt-3 font-medium">College Acceptance</div>
+                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-purple-400 animate-expand-horizontal delay-300"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Custom Animations */
+    @keyframes float-1 {
+        0%, 100% { transform: translateY(0) translateX(0); }
+        50% { transform: translateY(-20px) translateX(10px); }
+    }
+    
+    @keyframes float-2 {
+        0%, 100% { transform: translateY(0) translateX(0); }
+        50% { transform: translateY(15px) translateX(-15px); }
+    }
+    
+    @keyframes pulse-slow {
+        0%, 100% { opacity: 0.3; transform: scale(0.95); }
+        50% { opacity: 0.1; transform: scale(1.05); }
+    }
+    
+    @keyframes expand-horizontal {
+        0% { transform: scaleX(0); opacity: 0; }
+        50% { transform: scaleX(1); opacity: 1; }
+        100% { transform: scaleX(1); opacity: 1; }
+    }
+    
+    .animate-float-1 {
+        animation: float-1 8s ease-in-out infinite;
+    }
+    
+    .animate-float-2 {
+        animation: float-2 10s ease-in-out infinite;
+    }
+    
+    .animate-pulse-slow {
+        animation: pulse-slow 6s ease-in-out infinite;
+    }
+    
+    .animate-expand-horizontal {
+        animation: expand-horizontal 1.5s ease-out forwards;
+    }
+    
+    .delay-100 {
+        animation-delay: 0.1s;
+    }
+    
+    .delay-200 {
+        animation-delay: 0.2s;
+    }
+    
+    .delay-300 {
+        animation-delay: 0.3s;
+    }
+    
+    .transform-gpu {
+        transform-style: preserve-3d;
+    }
+</style>
+
+<script>
+    // Count-up animation
+    document.addEventListener('DOMContentLoaded', function() {
+        const countUpElements = document.querySelectorAll('.countup, .countup-ratio');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    const duration = 2000; // 2 seconds
+                    const start = 0;
+                    const increment = target / (duration / 16); // 60fps
+                    
+                    let current = start;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            clearInterval(timer);
+                            current = target;
+                        }
+                        entry.target.textContent = Math.floor(current);
+                    }, 16);
+                    
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        countUpElements.forEach(el => observer.observe(el));
+        
+        // Add hover 3D tilt effect
+        const statCards = document.querySelectorAll('.p-6');
+        statCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const xAxis = (window.innerWidth / 2 - e.pageX) / 15;
+                const yAxis = (window.innerHeight / 2 - e.pageY) / 15;
+                card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg) scale(1.05)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'rotateY(0deg) rotateX(0deg) scale(1)';
+            });
+        });
+    });
+</script>
+    
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About Our School</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2" data-aos="fade-right">
+                    <div class="relative rounded-xl overflow-hidden shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="School Building" class="w-full h-auto">
+                        <div class="absolute -bottom-6 -right-6 bg-yellow-400 w-32 h-32 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg floating">Since 1985</div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Mission & Vision</h3>
+                    <p class="text-gray-600 mb-6">Alvlyn International School is committed to providing a challenging and supportive learning environment that encourages students to achieve their highest potential academically, socially, and emotionally.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="ml-3">
+                                <h4 class="text-lg font-medium text-gray-800">Holistic Education</h4>
+                                <p class="text-gray-600">We focus on developing the whole child - mind, body, and character.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="ml-3">
+                                <h4 class="text-lg font-medium text-gray-800">Innovative Learning</h4>
+                                <p class="text-gray-600">Our curriculum incorporates technology and project-based learning.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="ml-3">
+                                <h4 class="text-lg font-medium text-gray-800">Community Focus</h4>
+                                <p class="text-gray-600">We foster strong partnerships with families and the community.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="inline-block mt-6 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Academics</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">A rigorous curriculum designed to prepare students for high school and beyond.</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fas fa-atom text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">STEM Program</h3>
+                    <p class="text-gray-600 mb-4">Our Science, Technology, Engineering, and Math program includes robotics, coding, and advanced lab experiences.</p>
+                    <a href="#" class="text-blue-600 font-medium inline-flex items-center">Learn More <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fas fa-language text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Language Arts</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive reading, writing, and communication skills development with a focus on critical thinking.</p>
+                    <a href="#" class="text-blue-600 font-medium inline-flex items-center">Learn More <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fas fa-globe-americas text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Social Studies</h3>
+                    <p class="text-gray-600 mb-4">Exploring world cultures, history, geography, and civic responsibility through engaging projects.</p>
+                    <a href="#" class="text-blue-600 font-medium inline-flex items-center">Learn More <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fas fa-music text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Arts Program</h3>
+                    <p class="text-gray-600 mb-4">Visual arts, music, theater, and dance programs to foster creativity and self-expression.</p>
+                    <a href="#" class="text-blue-600 font-medium inline-flex items-center">Learn More <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fas fa-running text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Physical Education</h3>
+                    <p class="text-gray-600 mb-4">Promoting health, wellness, and teamwork through sports and fitness activities.</p>
+                    <a href="#" class="text-blue-600 font-medium inline-flex items-center">Learn More <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fas fa-hands-helping text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Special Education</h3>
+                    <p class="text-gray-600 mb-4">Personalized learning plans and support services for students with diverse learning needs.</p>
+                    <a href="#" class="text-blue-600 font-medium inline-flex items-center">Learn More <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Facilities</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">State-of-the-art learning environments designed for 21st century education.</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="glide mb-12" data-aos="fade-up">
+                <div class="glide__track" data-glide-el="track">
+                    <ul class="glide__slides">
+                        <li class="glide__slide">
+                            <div class="relative rounded-xl overflow-hidden h-96">
+                                <img src="./Gf43Y1AW8AAoknB.jpeg" alt="Science Lab" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-8">
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-white">Science Laboratories</h3>
+                                        <p class="text-gray-200">Fully equipped labs for biology, chemistry, and physics experiments.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="glide__slide">
+                            <div class="relative rounded-xl overflow-hidden h-96">
+                                <img src="https://images.unsplash.com/photo-1588072432904-843af37f03ed?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" alt="Library" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-8">
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-white">Media Center</h3>
+                                        <p class="text-gray-200">Modern library with 20,000+ books, digital resources, and study spaces.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="glide__slide">
+                            <div class="relative rounded-xl overflow-hidden h-96">
+                                <img src="./The-Owls-Nest-International-School-Accra-Ghana-SchoolFinder-TortoisePathcom-1.jpeg" alt="Gymnasium" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-8">
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-white">Recreation</h3>
+                                        <p class="text-gray-200">Outdoor sports fields for all students including inter-school sports.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="glide__slide">
+                            <div class="relative rounded-xl overflow-hidden h-96">
+                                <img src="./ICT-LAP-e1558869106612.jpg" alt="Computer Lab" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-8">
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-white">Technology Center</h3>
+                                        <p class="text-gray-200">Computer labs with the latest hardware and software for digital learning.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="glide__arrows" data-glide-el="controls">
+                    <button class="glide__arrow glide__arrow--left absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 rounded-full w-10 h-10 flex items-center justify-center shadow-lg" data-glide-dir="<"><i class="fas fa-chevron-left"></i></button>
+                    <button class="glide__arrow glide__arrow--right absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 rounded-full w-10 h-10 flex items-center justify-center shadow-lg" data-glide-dir=">"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="glide__bullets mt-4 flex justify-center gap-2" data-glide-el="controls[nav]">
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=0"></button>
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=1"></button>
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=2"></button>
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=3"></button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-white rounded-xl p-8 shadow-md" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Technology Integration</h3>
+                    <p class="text-gray-600 mb-6">Every classroom is equipped with interactive smart boards, high-speed WiFi, and 1:1 device access for students. Our technology integration prepares students for the digital world while enhancing learning experiences.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Chromebooks or tablets for all students</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">3D printers and maker space</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Digital learning platforms</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-md" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Safety & Security</h3>
+                    <p class="text-gray-600 mb-6">Student safety is our top priority. Our campus features comprehensive security measures to ensure a safe learning environment for all students and staff.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Controlled access entry system</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Security cameras throughout campus</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Trained security personnel</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Emergency response plans</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Upcoming Events</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Join us for learning, celebration, and community building.</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative h-48">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1412&q=80" alt="Open House" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-md font-medium">Aug 15</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Fall Open House</h3>
+                        <p class="text-gray-600 mb-4">Prospective families are invited to tour our campus and meet teachers.</p>
+                        <div class="flex items-center text-gray-500">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>5:00 PM - 7:00 PM</span>
+                        </div>
+                        <a href="#" class="mt-4 inline-block text-blue-600 font-medium">More Details</a>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative h-48">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Science Fair" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-md font-medium">Sep 22</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Annual Science Fair</h3>
+                        <p class="text-gray-600 mb-4">Students showcase their innovative projects to the community.</p>
+                        <div class="flex items-center text-gray-500">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>9:00 AM - 2:00 PM</span>
+                        </div>
+                        <a href="#" class="mt-4 inline-block text-blue-600 font-medium">More Details</a>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative h-48">
+                        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Concert" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-md font-medium">Oct 10</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Fall Music Concert</h3>
+                        <p class="text-gray-600 mb-4">Our talented students perform seasonal favorites and classical pieces.</p>
+                        <div class="flex items-center text-gray-500">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>6:30 PM - 8:00 PM</span>
+                        </div>
+                        <a href="#" class="mt-4 inline-block text-blue-600 font-medium">More Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md font-medium transition">View All Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Our Community Says</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="glide-testimonials max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="glide__track" data-glide-el="track">
+                    <ul class="glide__slides">
+                        <li class="glide__slide">
+                            <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-6">
+                                    <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Parent" class="w-full h-full object-cover">
+                                </div>
+                                <p class="text-gray-600 italic mb-6">"Alvlyn International  has provided my child with an exceptional education. The teachers are dedicated and the administration is always responsive to parent concerns."</p>
+                                <div class="text-yellow-400 mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-800">Sarah Johnson</h4>
+                                <p class="text-gray-500">Parent of 8th Grader</p>
+                            </div>
+                        </li>
+                        <li class="glide__slide">
+                            <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-6">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student" class="w-full h-full object-cover">
+                                </div>
+                                <p class="text-gray-600 italic mb-6">"I love the STEM program at Alvyln! The robotics club has been my favorite activity, and I've learned so much from the hands-on projects."</p>
+                                <div class="text-yellow-400 mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-800">Michael Obeng</h4>
+                                <p class="text-gray-500">A JHS Student</p>
+                            </div>
+                        </li>
+                        <li class="glide__slide">
+                            <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                                <div class="w-20 h-20 rounded-full overflow-hidden mx-auto mb-6">
+                                    <img src="./WhatsApp Image 2025-04-10 at 9.04.50 PM.jpeg" alt="Teacher" class="w-full h-full object-cover">
+                                </div>
+                                <p class="text-gray-600 italic mb-6">"Teaching at Alvyln is rewarding because of the supportive community and the students' enthusiasm for learning. The professional development opportunities are excellent."</p>
+                                <div class="text-yellow-400 mb-3">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-800">Ms. Albright Abena Nyamekye</h4>
+                                <p class="text-gray-500">Administrator</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="glide__bullets mt-8 flex justify-center gap-2" data-glide-el="controls[nav]">
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=0"></button>
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=1"></button>
+                    <button class="glide__bullet w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none" data-glide-dir="=2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions CTA -->
+    <section id="admissions" class="py-16 bg-blue-600 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Join Our School Community?</h2>
+                <p class="text-xl mb-8 max-w-3xl mx-auto">Applications for the 2023-2024 school year are now being accepted. Don't miss the opportunity to be part of our exceptional learning environment.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#" class="bg-white text-blue-600 hover:bg-gray-100 px-8 py-4 rounded-md font-medium transition shadow-lg text-lg">Apply Now</a>
+                    <a href="#" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-600 px-8 py-4 rounded-md font-medium transition text-lg">Schedule a Tour</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Contact Us</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">We'd love to hear from you! Reach out with any questions.</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2" data-aos="fade-right">
+                    <div class="bg-gray-50 rounded-xl p-8 shadow-md h-full">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Get In Touch</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-medium text-gray-800">Address</h4>
+                                    <p class="text-gray-600">FS843 Bookshelf smooth Ablekuman-Oduman ,Grater Accra</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-medium text-gray-800">Phone</h4>
+                                    <p class="text-gray-600">(+233) 024 305 7566</p>
+                                    <p class="text-gray-600 mt-1">(+233) 024 649 5309</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-medium text-gray-800">Email</h4>
+                                    <p class="text-gray-600">info@Alvlynschool.edu</p>
+                                    <p class="text-gray-600 text-sm mt-1">Admissions: admissions@Alvlynschool.edu</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-medium text-gray-800">Office Hours</h4>
+                                    <p class="text-gray-600">Monday - Friday: 7:30 AM - 4:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="text-lg font-medium text-gray-800 mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-blue-100 hover:bg-blue-200 rounded-full flex items-center justify-center text-blue-600 transition">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-blue-100 hover:bg-blue-200 rounded-full flex items-center justify-center text-blue-600 transition">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-blue-100 hover:bg-blue-200 rounded-full flex items-center justify-center text-blue-600 transition">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-blue-100 hover:bg-blue-200 rounded-full flex items-center justify-center text-blue-600 transition">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div class="bg-gray-50 rounded-xl p-8 shadow-md h-full">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Send Us a Message</h3>
+                        <form>
+                            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                                    <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+                                <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition w-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215256027078!2d-73.98784492403297!3d40.74844097138969!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1689876448153!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Alvlyn International </h3>
+                    <p class="text-gray-400 mb-4">Providing quality education for grades 6-8 since 1985.</p>
+                    <p class="text-gray-400">Accredited by the National Association of Secondary Schools.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Calendar</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Staff Directory</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Lunch Menu</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Parent Resources</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Student Handbook</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Academics</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Curriculum</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Special Programs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Library Resources</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Academic Calendar</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Testing Information</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Subscribe to our newsletter for the latest school news and updates.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-md focus:outline-none text-gray-800 w-full">
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-md">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 Alvlyn International School. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition opacity-0 invisible">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+   <!-- Add this right before the closing </body> tag -->
+<!-- Notice Board Modal -->
+<div id="notice-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 hidden">
+    <div class="bg-white rounded-xl max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+        <div class="sticky top-0 bg-white p-4 border-b flex justify-between items-center">
+            <h3 class="text-xl font-bold text-gray-800">Important Notices</h3>
+            <button id="close-notice-modal" class="text-gray-500 hover:text-gray-700">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+        
+        <div class="p-6">
+            <div id="notice-items" class="space-y-6">
+                <!-- Notices will be inserted here dynamically -->
+            </div>
+        </div>
+        
+        <div class="sticky bottom-0 bg-white p-4 border-t flex justify-between items-center">
+            <div class="flex items-center">
+                <input type="checkbox" id="dont-show-again" class="mr-2">
+                <label for="dont-show-again" class="text-sm text-gray-600">Don't show these again today</label>
+            </div>
+            <button id="close-notice-modal-bottom" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md font-medium">
+                Close
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Notice Indicator (floating button) -->
+<div id="notice-indicator" class="fixed right-6 bottom-24 z-40 bg-red-600 text-white rounded-full w-12 h-12 flex items-center justify-center shadow-lg cursor-pointer hover:bg-red-700 transition">
+    <div class="relative">
+        <i class="fas fa-bell text-xl"></i>
+        <span id="notice-count" class="absolute -top-2 -right-2 bg-white text-red-600 text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span>
+    </div>
+</div>
+
+    <!-- Scripts -->
+    <!-- Glide.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/glide.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Smooth Scroll Polyfill -->
+    <script src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"></script>
+    <script>
+        // Initialize AOS animation
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize Glide.js for facilities slider
+        new Glide('.glide', {
+            type: 'carousel',
+            perView: 1,
+            gap: 0,
+            autoplay: 3000,
+            animationDuration: 800
+        }).mount();
+
+        // Initialize Glide.js for testimonials
+        new Glide('.glide-testimonials', {
+            type: 'carousel',
+            perView: 1,
+            gap: 0,
+            autoplay: 4000,
+            animationDuration: 800
+        }).mount();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg', 'py-2');
+                navbar.classList.remove('py-3');
+            } else {
+                navbar.classList.remove('shadow-lg', 'py-2');
+                navbar.classList.add('py-3');
+            }
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.add('opacity-0', 'invisible');
+                backToTopButton.classList.remove('opacity-100', 'visible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+
+       // Notice Board Modal with Auto-Show Functionality
+const noticeModal = document.getElementById('notice-modal');
+const noticeIndicator = document.getElementById('notice-indicator');
+const closeNoticeModal = document.getElementById('close-notice-modal');
+const closeNoticeModalBottom = document.getElementById('close-notice-modal-bottom');
+const noticeCount = document.getElementById('notice-count');
+const dontShowAgainCheckbox = document.getElementById('dont-show-again');
+
+// Sample notices data
+const notices = [
+    {
+        id: 1,
+        title: "URGENT: School Closure Tomorrow",
+        content: "Due to severe weather warnings, school will be closed tomorrow. All classes will resume on Monday.",
+        date: "Aug 4, 2023",
+        status: "URGENT",
+        type: "urgent", // urgent, important, or regular
+        isNew: true
+    },
+    {
+        id: 2,
+        title: "Parent-Teacher Conference Signup",
+        content: "Signup sheets for parent-teacher conferences are now available in the school office.",
+        date: "Aug 2, 2023",
+        status: "Important",
+        type: "important",
+        isNew: true
+    },
+    {
+        id: 3,
+        title: "School Supply List Available",
+        content: "The school supply list for the 2023-2024 school year is now available on our website.",
+        date: "Jul 28, 2023",
+        status: "Info",
+        type: "regular",
+        isNew: false
+    }
+];
+
+// Check if notices should be shown today
+function shouldShowNoticesToday() {
+    const lastShownDate = localStorage.getItem('noticesLastShown');
+    if (!lastShownDate) return true;
+    
+    const today = new Date().toDateString();
+    return lastShownDate !== today;
+}
+
+// Check if there are important/urgent unread notices
+function hasUnreadImportantNotices() {
+    const readNoticeIds = JSON.parse(localStorage.getItem('readNotices') || '[]');
+    return notices.some(notice => 
+        (notice.type === 'important' || notice.type === 'urgent') && 
+        !readNoticeIds.includes(notice.id)
+    );
+}
+
+// Mark notices as read
+function markNoticesAsRead() {
+    const noticeIds = notices.map(notice => notice.id);
+    localStorage.setItem('readNotices', JSON.stringify(noticeIds));
+    
+    if (dontShowAgainCheckbox.checked) {
+        localStorage.setItem('noticesLastShown', new Date().toDateString());
+    }
+}
+
+// Render notices to the modal
+function renderNotices() {
+    const noticeItems = document.getElementById('notice-items');
+    noticeItems.innerHTML = '';
+    
+    const readNoticeIds = JSON.parse(localStorage.getItem('readNotices') || '[]');
+    let unreadImportantCount = 0;
+    
+    notices.forEach(notice => {
+        // Determine styling based on notice type
+        let borderColor, bgColor, textColor;
+        switch(notice.type) {
+            case 'urgent':
+                borderColor = 'border-red-500';
+                bgColor = 'bg-red-50';
+                textColor = 'text-red-800';
+                break;
+            case 'important':
+                borderColor = 'border-yellow-500';
+                bgColor = 'bg-yellow-50';
+                textColor = 'text-yellow-800';
+                break;
+            default:
+                borderColor = 'border-blue-500';
+                bgColor = 'bg-blue-50';
+                textColor = 'text-blue-800';
+        }
+        
+        // Count unread important notices
+        if ((notice.type === 'important' || notice.type === 'urgent') && 
+            !readNoticeIds.includes(notice.id)) {
+            unreadImportantCount++;
+        }
+        
+        noticeItems.innerHTML += `
+            <div class="notice-item ${bgColor} p-4 rounded-lg border-l-4 ${borderColor}">
+                <div class="flex justify-between items-start">
+                    <h4 class="font-bold text-lg ${textColor}">${notice.title}</h4>
+                    <span class="text-sm ${notice.type === 'urgent' ? 'bg-red-100 text-red-800' : 'bg-white text-gray-500'} px-2 py-1 rounded">${notice.status}</span>
+                </div>
+                <p class="text-gray-700 mt-2">${notice.content}</p>
+                <div class="flex justify-between items-center mt-3">
+                    <span class="text-sm text-gray-500"><i class="far fa-calendar-alt mr-1"></i> Posted: ${notice.date}</span>
+                    <button class="text-blue-600 hover:text-blue-800 text-sm font-medium">Read More</button>
+                </div>
+            </div>
+        `;
+    });
+    
+    // Update notice count (only show count for important/urgent notices)
+    noticeCount.textContent = unreadImportantCount;
+    noticeIndicator.style.display = unreadImportantCount > 0 ? 'flex' : 'none';
+    
+    return unreadImportantCount;
+}
+
+// Show modal if conditions are met
+function showModalIfNeeded() {
+    // Always show urgent notices regardless of previous interactions
+    const hasUrgentNotices = notices.some(n => n.type === 'urgent' && n.isNew);
+    
+    if (hasUrgentNotices) {
+        noticeModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+        return;
+    }
+    
+    // For important notices, check if we should show them today
+    if (shouldShowNoticesToday() && hasUnreadImportantNotices()) {
+        noticeModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+// Event listeners
+noticeIndicator.addEventListener('click', () => {
+    noticeModal.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+});
+
+closeNoticeModal.addEventListener('click', () => {
+    noticeModal.classList.add('hidden');
+    document.body.style.overflow = 'auto';
+    markNoticesAsRead();
+});
+
+closeNoticeModalBottom.addEventListener('click', () => {
+    noticeModal.classList.add('hidden');
+    document.body.style.overflow = 'auto';
+    markNoticesAsRead();
+});
+
+// Initialize when page loads
+document.addEventListener('DOMContentLoaded', () => {
+    renderNotices();
+    showModalIfNeeded();
+    
+    // Optional: Auto-show after a short delay (better UX)
+    setTimeout(showModalIfNeeded, 1500);
+});
+    </script>
+</body>
+</html>
